@@ -1,37 +1,31 @@
 AI Sports Predictor Daily Report
-Generated: 2026-11-27T20:54:25
+Generated: 2026-11-28T19:45:19
 Model version: v1.0.0
 
 Today's NBA Predictions
-- Miami Heat at New York Knicks: New York Knicks, New York Knicks 135 - 104 Miami Heat, home 80.0%, away 20.0%, confidence Medium
-- Milwaukee Bucks at Detroit Pistons: Detroit Pistons, Detroit Pistons 118 - 94 Milwaukee Bucks, home 68.0%, away 32.0%, confidence Medium
-- Philadelphia 76ers at Indiana Pacers: Philadelphia 76ers, Indiana Pacers 108 - 110 Philadelphia 76ers, home 30.0%, away 70.0%, confidence Medium
-- Brooklyn Nets at Toronto Raptors: Toronto Raptors, Toronto Raptors 122 - 95 Brooklyn Nets, home 70.0%, away 30.0%, confidence Medium
-- Atlanta Hawks at Boston Celtics: Boston Celtics, Boston Celtics 113 - 104 Atlanta Hawks, home 62.5%, away 37.5%, confidence Medium
-- Memphis Grizzlies at Minnesota Timberwolves: Minnesota Timberwolves, Minnesota Timberwolves 130 - 95 Memphis Grizzlies, home 70.0%, away 30.0%, confidence Medium
-- Dallas Mavericks at Phoenix Suns: Phoenix Suns, Phoenix Suns 115 - 110 Dallas Mavericks, home 70.0%, away 30.0%, confidence Medium
-- Los Angeles Lakers at San Antonio Spurs: San Antonio Spurs, San Antonio Spurs 122 - 92 Los Angeles Lakers, home 80.0%, away 20.0%, confidence Medium
-- Denver Nuggets at Utah Jazz: Denver Nuggets, Utah Jazz 109 - 127 Denver Nuggets, home 30.0%, away 70.0%, confidence Medium
-- New Orleans Pelicans at LA Clippers: LA Clippers, LA Clippers 126 - 105 New Orleans Pelicans, home 70.0%, away 30.0%, confidence Medium
-- Golden State Warriors at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 115 - 106 Golden State Warriors, home 70.0%, away 30.0%, confidence Medium
+- Orlando Magic at Washington Wizards: Orlando Magic, Washington Wizards 94 - 126 Orlando Magic, home 30.0%, away 70.0%, confidence Medium
+- Brooklyn Nets at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 128 - 88 Brooklyn Nets, home 70.0%, away 30.0%, confidence Medium
+- Indiana Pacers at Chicago Bulls: Chicago Bulls, Chicago Bulls 115 - 114 Indiana Pacers, home 61.2%, away 38.8%, confidence Low
+- Oklahoma City Thunder at Milwaukee Bucks: Oklahoma City Thunder, Milwaukee Bucks 98 - 118 Oklahoma City Thunder, home 32.0%, away 68.0%, confidence Medium
+- Philadelphia 76ers at Houston Rockets: Houston Rockets, Houston Rockets 113 - 91 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
 
 Today's Football Predictions
 - No games available.
 
 Highest Confidence Picks
-- Miami Heat at New York Knicks: New York Knicks, New York Knicks 135 - 104 Miami Heat, home 80.0%, away 20.0%, confidence Medium
-- Los Angeles Lakers at San Antonio Spurs: San Antonio Spurs, San Antonio Spurs 122 - 92 Los Angeles Lakers, home 80.0%, away 20.0%, confidence Medium
-- Philadelphia 76ers at Indiana Pacers: Philadelphia 76ers, Indiana Pacers 108 - 110 Philadelphia 76ers, home 30.0%, away 70.0%, confidence Medium
+- Orlando Magic at Washington Wizards: Orlando Magic, Washington Wizards 94 - 126 Orlando Magic, home 30.0%, away 70.0%, confidence Medium
+- Brooklyn Nets at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 128 - 88 Brooklyn Nets, home 70.0%, away 30.0%, confidence Medium
+- Philadelphia 76ers at Houston Rockets: Houston Rockets, Houston Rockets 113 - 91 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
 
 Upset Watch
-- Milwaukee Bucks at Detroit Pistons: Detroit Pistons, Detroit Pistons 118 - 94 Milwaukee Bucks, home 68.0%, away 32.0%, confidence Medium
-- Atlanta Hawks at Boston Celtics: Boston Celtics, Boston Celtics 113 - 104 Atlanta Hawks, home 62.5%, away 37.5%, confidence Medium
+- Oklahoma City Thunder at Milwaukee Bucks: Oklahoma City Thunder, Milwaukee Bucks 98 - 118 Oklahoma City Thunder, home 32.0%, away 68.0%, confidence Medium
+- Indiana Pacers at Chicago Bulls: Chicago Bulls, Chicago Bulls 115 - 114 Indiana Pacers, home 61.2%, away 38.8%, confidence Low
 
 Draw Watch
 - No games available.
 
 Injury Risk Games
-- Miami Heat at New York Knicks: New York Knicks, New York Knicks 135 - 104 Miami Heat, home 80.0%, away 20.0%, confidence Medium
-- Milwaukee Bucks at Detroit Pistons: Detroit Pistons, Detroit Pistons 118 - 94 Milwaukee Bucks, home 68.0%, away 32.0%, confidence Medium
-- Philadelphia 76ers at Indiana Pacers: Philadelphia 76ers, Indiana Pacers 108 - 110 Philadelphia 76ers, home 30.0%, away 70.0%, confidence Medium
-- Brooklyn Nets at Toronto Raptors: Toronto Raptors, Toronto Raptors 122 - 95 Brooklyn Nets, home 70.0%, away 30.0%, confidence Medium
+- Orlando Magic at Washington Wizards: Orlando Magic, Washington Wizards 94 - 126 Orlando Magic, home 30.0%, away 70.0%, confidence Medium
+- Brooklyn Nets at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 128 - 88 Brooklyn Nets, home 70.0%, away 30.0%, confidence Medium
+- Indiana Pacers at Chicago Bulls: Chicago Bulls, Chicago Bulls 115 - 114 Indiana Pacers, home 61.2%, away 38.8%, confidence Low
+- Oklahoma City Thunder at Milwaukee Bucks: Oklahoma City Thunder, Milwaukee Bucks 98 - 118 Oklahoma City Thunder, home 32.0%, away 68.0%, confidence Medium
