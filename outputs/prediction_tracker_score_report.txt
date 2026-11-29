@@ -1,5 +1,5 @@
 Prediction Tracker Score Report
-Generated: 2026-11-28T19:53:55
+Generated: 2026-11-29T20:13:33
 
 Tracker rows: 31
 ESPN dates checked: 12
