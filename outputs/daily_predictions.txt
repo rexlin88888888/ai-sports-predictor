@@ -1,38 +1,27 @@
 AI Sports Predictor Daily Report
-Generated: 2026-12-02T10:27:02
+Generated: 2026-12-03T14:47:08
 Model version: v1.0.0
 
 Today's NBA Predictions
-- Memphis Grizzlies at Detroit Pistons: Detroit Pistons, Detroit Pistons 130 - 89 Memphis Grizzlies, home 68.0%, away 32.0%, confidence Medium
-- Denver Nuggets at Philadelphia 76ers: Denver Nuggets, Philadelphia 76ers 102 - 117 Denver Nuggets, home 32.0%, away 68.0%, confidence Medium
-- Charlotte Hornets at Boston Celtics: Charlotte Hornets, Boston Celtics 101 - 115 Charlotte Hornets, home 30.0%, away 70.0%, confidence Medium
-- Orlando Magic at Dallas Mavericks: Orlando Magic, Dallas Mavericks 105 - 114 Orlando Magic, home 30.0%, away 70.0%, confidence Medium
-- New York Knicks at Milwaukee Bucks: New York Knicks, Milwaukee Bucks 85 - 136 New York Knicks, home 28.0%, away 72.0%, confidence Medium
-- Los Angeles Lakers at New Orleans Pelicans: Los Angeles Lakers, New Orleans Pelicans 111 - 113 Los Angeles Lakers, home 38.2%, away 61.8%, confidence Low
-- Brooklyn Nets at Oklahoma City Thunder: Oklahoma City Thunder, Oklahoma City Thunder 123 - 92 Brooklyn Nets, home 70.0%, away 30.0%, confidence Medium
-- Indiana Pacers at Atlanta Hawks: Atlanta Hawks, Atlanta Hawks 117 - 106 Indiana Pacers, home 70.0%, away 30.0%, confidence Medium
-- Toronto Raptors at San Antonio Spurs: San Antonio Spurs, San Antonio Spurs 122 - 104 Toronto Raptors, home 75.7%, away 24.3%, confidence Medium
-- Sacramento Kings at Phoenix Suns: Phoenix Suns, Phoenix Suns 115 - 105 Sacramento Kings, home 70.0%, away 30.0%, confidence Medium
-- Minnesota Timberwolves at LA Clippers: LA Clippers, LA Clippers 119 - 105 Minnesota Timberwolves, home 64.0%, away 36.0%, confidence Medium
+- Washington Wizards at Miami Heat: Miami Heat, Miami Heat 142 - 97 Washington Wizards, home 80.0%, away 20.0%, confidence Medium
+- Cleveland Cavaliers at Chicago Bulls: Cleveland Cavaliers, Chicago Bulls 108 - 118 Cleveland Cavaliers, home 30.0%, away 70.0%, confidence Medium
+- Utah Jazz at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 124 - 109 Utah Jazz, home 70.0%, away 30.0%, confidence Medium
 
 Today's Football Predictions
 - No games available.
 
 Highest Confidence Picks
-- Toronto Raptors at San Antonio Spurs: San Antonio Spurs, San Antonio Spurs 122 - 104 Toronto Raptors, home 75.7%, away 24.3%, confidence Medium
-- New York Knicks at Milwaukee Bucks: New York Knicks, Milwaukee Bucks 85 - 136 New York Knicks, home 28.0%, away 72.0%, confidence Medium
-- Charlotte Hornets at Boston Celtics: Charlotte Hornets, Boston Celtics 101 - 115 Charlotte Hornets, home 30.0%, away 70.0%, confidence Medium
+- Washington Wizards at Miami Heat: Miami Heat, Miami Heat 142 - 97 Washington Wizards, home 80.0%, away 20.0%, confidence Medium
+- Cleveland Cavaliers at Chicago Bulls: Cleveland Cavaliers, Chicago Bulls 108 - 118 Cleveland Cavaliers, home 30.0%, away 70.0%, confidence Medium
+- Utah Jazz at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 124 - 109 Utah Jazz, home 70.0%, away 30.0%, confidence Medium
 
 Upset Watch
-- Memphis Grizzlies at Detroit Pistons: Detroit Pistons, Detroit Pistons 130 - 89 Memphis Grizzlies, home 68.0%, away 32.0%, confidence Medium
-- Minnesota Timberwolves at LA Clippers: LA Clippers, LA Clippers 119 - 105 Minnesota Timberwolves, home 64.0%, away 36.0%, confidence Medium
-- Los Angeles Lakers at New Orleans Pelicans: Los Angeles Lakers, New Orleans Pelicans 111 - 113 Los Angeles Lakers, home 38.2%, away 61.8%, confidence Low
+- No games available.
 
 Draw Watch
 - No games available.
 
 Injury Risk Games
-- Memphis Grizzlies at Detroit Pistons: Detroit Pistons, Detroit Pistons 130 - 89 Memphis Grizzlies, home 68.0%, away 32.0%, confidence Medium
-- Denver Nuggets at Philadelphia 76ers: Denver Nuggets, Philadelphia 76ers 102 - 117 Denver Nuggets, home 32.0%, away 68.0%, confidence Medium
-- Charlotte Hornets at Boston Celtics: Charlotte Hornets, Boston Celtics 101 - 115 Charlotte Hornets, home 30.0%, away 70.0%, confidence Medium
-- Orlando Magic at Dallas Mavericks: Orlando Magic, Dallas Mavericks 105 - 114 Orlando Magic, home 30.0%, away 70.0%, confidence Medium
+- Washington Wizards at Miami Heat: Miami Heat, Miami Heat 142 - 97 Washington Wizards, home 80.0%, away 20.0%, confidence Medium
+- Cleveland Cavaliers at Chicago Bulls: Cleveland Cavaliers, Chicago Bulls 108 - 118 Cleveland Cavaliers, home 30.0%, away 70.0%, confidence Medium
+- Utah Jazz at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 124 - 109 Utah Jazz, home 70.0%, away 30.0%, confidence Medium
