@@ -1,19 +1,17 @@
 AI Sports Predictor Daily Report
-Generated: 2026-12-03T14:47:08
+Generated: 2026-12-04T20:32:08
 Model version: v1.0.0
 
 Today's NBA Predictions
-- Washington Wizards at Miami Heat: Miami Heat, Miami Heat 142 - 97 Washington Wizards, home 80.0%, away 20.0%, confidence Medium
-- Cleveland Cavaliers at Chicago Bulls: Cleveland Cavaliers, Chicago Bulls 108 - 118 Cleveland Cavaliers, home 30.0%, away 70.0%, confidence Medium
-- Utah Jazz at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 124 - 109 Utah Jazz, home 70.0%, away 30.0%, confidence Medium
+- Philadelphia 76ers at Atlanta Hawks: Atlanta Hawks, Atlanta Hawks 113 - 103 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
+- San Antonio Spurs at Dallas Mavericks: San Antonio Spurs, Dallas Mavericks 98 - 129 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
 
 Today's Football Predictions
 - No games available.
 
 Highest Confidence Picks
-- Washington Wizards at Miami Heat: Miami Heat, Miami Heat 142 - 97 Washington Wizards, home 80.0%, away 20.0%, confidence Medium
-- Cleveland Cavaliers at Chicago Bulls: Cleveland Cavaliers, Chicago Bulls 108 - 118 Cleveland Cavaliers, home 30.0%, away 70.0%, confidence Medium
-- Utah Jazz at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 124 - 109 Utah Jazz, home 70.0%, away 30.0%, confidence Medium
+- San Antonio Spurs at Dallas Mavericks: San Antonio Spurs, Dallas Mavericks 98 - 129 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- Philadelphia 76ers at Atlanta Hawks: Atlanta Hawks, Atlanta Hawks 113 - 103 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
 
 Upset Watch
 - No games available.
@@ -22,6 +20,5 @@ Draw Watch
 - No games available.
 
 Injury Risk Games
-- Washington Wizards at Miami Heat: Miami Heat, Miami Heat 142 - 97 Washington Wizards, home 80.0%, away 20.0%, confidence Medium
-- Cleveland Cavaliers at Chicago Bulls: Cleveland Cavaliers, Chicago Bulls 108 - 118 Cleveland Cavaliers, home 30.0%, away 70.0%, confidence Medium
-- Utah Jazz at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 124 - 109 Utah Jazz, home 70.0%, away 30.0%, confidence Medium
+- Philadelphia 76ers at Atlanta Hawks: Atlanta Hawks, Atlanta Hawks 113 - 103 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
+- San Antonio Spurs at Dallas Mavericks: San Antonio Spurs, Dallas Mavericks 98 - 129 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
