@@ -1,24 +1,24 @@
 AI Sports Predictor Daily Report
-Generated: 2026-12-04T20:32:08
+Generated: 2026-12-05T20:06:45
 Model version: v1.0.0
 
 Today's NBA Predictions
-- Philadelphia 76ers at Atlanta Hawks: Atlanta Hawks, Atlanta Hawks 113 - 103 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
-- San Antonio Spurs at Dallas Mavericks: San Antonio Spurs, Dallas Mavericks 98 - 129 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- Boston Celtics at Detroit Pistons: Detroit Pistons, Detroit Pistons 107 - 105 Boston Celtics, home 61.3%, away 38.7%, confidence Low
+- Memphis Grizzlies at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 129 - 96 Memphis Grizzlies, home 70.0%, away 30.0%, confidence Medium
 
 Today's Football Predictions
 - No games available.
 
 Highest Confidence Picks
-- San Antonio Spurs at Dallas Mavericks: San Antonio Spurs, Dallas Mavericks 98 - 129 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
-- Philadelphia 76ers at Atlanta Hawks: Atlanta Hawks, Atlanta Hawks 113 - 103 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
+- Memphis Grizzlies at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 129 - 96 Memphis Grizzlies, home 70.0%, away 30.0%, confidence Medium
+- Boston Celtics at Detroit Pistons: Detroit Pistons, Detroit Pistons 107 - 105 Boston Celtics, home 61.3%, away 38.7%, confidence Low
 
 Upset Watch
-- No games available.
+- Boston Celtics at Detroit Pistons: Detroit Pistons, Detroit Pistons 107 - 105 Boston Celtics, home 61.3%, away 38.7%, confidence Low
 
 Draw Watch
 - No games available.
 
 Injury Risk Games
-- Philadelphia 76ers at Atlanta Hawks: Atlanta Hawks, Atlanta Hawks 113 - 103 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
-- San Antonio Spurs at Dallas Mavericks: San Antonio Spurs, Dallas Mavericks 98 - 129 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- Boston Celtics at Detroit Pistons: Detroit Pistons, Detroit Pistons 107 - 105 Boston Celtics, home 61.3%, away 38.7%, confidence Low
+- Memphis Grizzlies at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 129 - 96 Memphis Grizzlies, home 70.0%, away 30.0%, confidence Medium
