@@ -1,40 +1,21 @@
 AI Sports Predictor Daily Report
-Generated: 2026-12-10T02:40:37
+Generated: 2026-12-11T05:34:32
 Model version: v1.0.0
 
 Today's NBA Predictions
-- New York Knicks at Charlotte Hornets: New York Knicks, Charlotte Hornets 104 - 121 New York Knicks, home 28.0%, away 72.0%, confidence Medium
-- Chicago Bulls at Orlando Magic: Orlando Magic, Orlando Magic 120 - 102 Chicago Bulls, home 70.0%, away 30.0%, confidence Medium
-- Indiana Pacers at Washington Wizards: Indiana Pacers, Washington Wizards 105 - 121 Indiana Pacers, home 33.5%, away 66.5%, confidence Medium
-- Detroit Pistons at Philadelphia 76ers: Detroit Pistons, Philadelphia 76ers 100 - 109 Detroit Pistons, home 31.9%, away 68.1%, confidence Medium
-- New Orleans Pelicans at Brooklyn Nets: New Orleans Pelicans, Brooklyn Nets 108 - 116 New Orleans Pelicans, home 39.9%, away 60.1%, confidence Low
-- Cleveland Cavaliers at Miami Heat: Miami Heat, Miami Heat 125 - 109 Cleveland Cavaliers, home 64.9%, away 35.1%, confidence Medium
-- Toronto Raptors at Milwaukee Bucks: Toronto Raptors, Milwaukee Bucks 101 - 118 Toronto Raptors, home 30.0%, away 70.0%, confidence Medium
-- Portland Trail Blazers at Dallas Mavericks: Portland Trail Blazers, Dallas Mavericks 110 - 116 Portland Trail Blazers, home 30.0%, away 70.0%, confidence Medium
-- Oklahoma City Thunder at Phoenix Suns: Oklahoma City Thunder, Phoenix Suns 106 - 115 Oklahoma City Thunder, home 36.5%, away 63.5%, confidence Medium
-- Denver Nuggets at Golden State Warriors: Denver Nuggets, Golden State Warriors 106 - 118 Denver Nuggets, home 30.0%, away 70.0%, confidence Medium
-- Utah Jazz at Los Angeles Lakers: Los Angeles Lakers, Los Angeles Lakers 117 - 105 Utah Jazz, home 66.9%, away 33.1%, confidence Medium
-- Minnesota Timberwolves at Sacramento Kings: Minnesota Timberwolves, Sacramento Kings 105 - 116 Minnesota Timberwolves, home 30.0%, away 70.0%, confidence Medium
-- Houston Rockets at LA Clippers: LA Clippers, LA Clippers 114 - 102 Houston Rockets, home 70.0%, away 30.0%, confidence Medium
+- San Antonio Spurs at Boston Celtics: San Antonio Spurs, Boston Celtics 103 - 116 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
 
 Today's Football Predictions
 - No games available.
 
 Highest Confidence Picks
-- New York Knicks at Charlotte Hornets: New York Knicks, Charlotte Hornets 104 - 121 New York Knicks, home 28.0%, away 72.0%, confidence Medium
-- Chicago Bulls at Orlando Magic: Orlando Magic, Orlando Magic 120 - 102 Chicago Bulls, home 70.0%, away 30.0%, confidence Medium
-- Toronto Raptors at Milwaukee Bucks: Toronto Raptors, Milwaukee Bucks 101 - 118 Toronto Raptors, home 30.0%, away 70.0%, confidence Medium
+- San Antonio Spurs at Boston Celtics: San Antonio Spurs, Boston Celtics 103 - 116 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
 
 Upset Watch
-- Utah Jazz at Los Angeles Lakers: Los Angeles Lakers, Los Angeles Lakers 117 - 105 Utah Jazz, home 66.9%, away 33.1%, confidence Medium
-- Indiana Pacers at Washington Wizards: Indiana Pacers, Washington Wizards 105 - 121 Indiana Pacers, home 33.5%, away 66.5%, confidence Medium
-- Cleveland Cavaliers at Miami Heat: Miami Heat, Miami Heat 125 - 109 Cleveland Cavaliers, home 64.9%, away 35.1%, confidence Medium
+- No games available.
 
 Draw Watch
 - No games available.
 
 Injury Risk Games
-- New York Knicks at Charlotte Hornets: New York Knicks, Charlotte Hornets 104 - 121 New York Knicks, home 28.0%, away 72.0%, confidence Medium
-- Chicago Bulls at Orlando Magic: Orlando Magic, Orlando Magic 120 - 102 Chicago Bulls, home 70.0%, away 30.0%, confidence Medium
-- Indiana Pacers at Washington Wizards: Indiana Pacers, Washington Wizards 105 - 121 Indiana Pacers, home 33.5%, away 66.5%, confidence Medium
-- Detroit Pistons at Philadelphia 76ers: Detroit Pistons, Philadelphia 76ers 100 - 109 Detroit Pistons, home 31.9%, away 68.1%, confidence Medium
+- San Antonio Spurs at Boston Celtics: San Antonio Spurs, Boston Celtics 103 - 116 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
