@@ -1,21 +1,35 @@
 AI Sports Predictor Daily Report
-Generated: 2026-12-11T05:34:32
+Generated: 2026-12-12T05:30:41
 Model version: v1.0.0
 
 Today's NBA Predictions
-- San Antonio Spurs at Boston Celtics: San Antonio Spurs, Boston Celtics 103 - 116 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- Milwaukee Bucks at Memphis Grizzlies: Milwaukee Bucks, Memphis Grizzlies 103 - 118 Milwaukee Bucks, home 32.1%, away 67.9%, confidence Medium
+- Charlotte Hornets at Washington Wizards: Charlotte Hornets, Washington Wizards 89 - 137 Charlotte Hornets, home 30.0%, away 70.0%, confidence Medium
+- Orlando Magic at Philadelphia 76ers: Orlando Magic, Philadelphia 76ers 99 - 111 Orlando Magic, home 31.4%, away 68.6%, confidence Medium
+- Golden State Warriors at Cleveland Cavaliers: Cleveland Cavaliers, Cleveland Cavaliers 116 - 103 Golden State Warriors, home 70.0%, away 30.0%, confidence Medium
+- New York Knicks at Miami Heat: New York Knicks, Miami Heat 107 - 131 New York Knicks, home 28.0%, away 72.0%, confidence Medium
+- Minnesota Timberwolves at Phoenix Suns: Minnesota Timberwolves, Phoenix Suns 110 - 112 Minnesota Timberwolves, home 36.6%, away 63.4%, confidence Low
+- Denver Nuggets at Utah Jazz: Denver Nuggets, Utah Jazz 109 - 127 Denver Nuggets, home 30.0%, away 70.0%, confidence Medium
+- Atlanta Hawks at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 116 - 107 Atlanta Hawks, home 54.0%, away 46.0%, confidence Low
 
 Today's Football Predictions
 - No games available.
 
 Highest Confidence Picks
-- San Antonio Spurs at Boston Celtics: San Antonio Spurs, Boston Celtics 103 - 116 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- New York Knicks at Miami Heat: New York Knicks, Miami Heat 107 - 131 New York Knicks, home 28.0%, away 72.0%, confidence Medium
+- Charlotte Hornets at Washington Wizards: Charlotte Hornets, Washington Wizards 89 - 137 Charlotte Hornets, home 30.0%, away 70.0%, confidence Medium
+- Golden State Warriors at Cleveland Cavaliers: Cleveland Cavaliers, Cleveland Cavaliers 116 - 103 Golden State Warriors, home 70.0%, away 30.0%, confidence Medium
 
 Upset Watch
-- No games available.
+- Milwaukee Bucks at Memphis Grizzlies: Milwaukee Bucks, Memphis Grizzlies 103 - 118 Milwaukee Bucks, home 32.1%, away 67.9%, confidence Medium
+- Minnesota Timberwolves at Phoenix Suns: Minnesota Timberwolves, Phoenix Suns 110 - 112 Minnesota Timberwolves, home 36.6%, away 63.4%, confidence Low
+- Atlanta Hawks at Portland Trail Blazers: Portland Trail Blazers, Portland Trail Blazers 116 - 107 Atlanta Hawks, home 54.0%, away 46.0%, confidence Low
 
 Draw Watch
 - No games available.
 
 Injury Risk Games
-- San Antonio Spurs at Boston Celtics: San Antonio Spurs, Boston Celtics 103 - 116 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- Milwaukee Bucks at Memphis Grizzlies: Milwaukee Bucks, Memphis Grizzlies 103 - 118 Milwaukee Bucks, home 32.1%, away 67.9%, confidence Medium
+- Charlotte Hornets at Washington Wizards: Charlotte Hornets, Washington Wizards 89 - 137 Charlotte Hornets, home 30.0%, away 70.0%, confidence Medium
+- Orlando Magic at Philadelphia 76ers: Orlando Magic, Philadelphia 76ers 99 - 111 Orlando Magic, home 31.4%, away 68.6%, confidence Medium
+- Golden State Warriors at Cleveland Cavaliers: Cleveland Cavaliers, Cleveland Cavaliers 116 - 103 Golden State Warriors, home 70.0%, away 30.0%, confidence Medium
