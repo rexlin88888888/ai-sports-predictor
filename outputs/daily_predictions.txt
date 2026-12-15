@@ -1,38 +1,24 @@
 AI Sports Predictor Daily Report
-Generated: 2026-12-14T03:32:24
+Generated: 2026-12-15T09:47:58
 Model version: v1.0.0
 
 Today's NBA Predictions
-- Toronto Raptors at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 118 - 104 Toronto Raptors, home 70.0%, away 30.0%, confidence Medium
-- Brooklyn Nets at Detroit Pistons: Detroit Pistons, Detroit Pistons 119 - 91 Brooklyn Nets, home 68.0%, away 32.0%, confidence Medium
-- Philadelphia 76ers at Orlando Magic: Orlando Magic, Orlando Magic 113 - 96 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
-- Washington Wizards at Boston Celtics: Boston Celtics, Boston Celtics 129 - 92 Washington Wizards, home 68.0%, away 32.0%, confidence Medium
-- Miami Heat at Chicago Bulls: Miami Heat, Chicago Bulls 110 - 132 Miami Heat, home 28.0%, away 72.0%, confidence Medium
-- Milwaukee Bucks at Dallas Mavericks: Dallas Mavericks, Dallas Mavericks 114 - 107 Milwaukee Bucks, home 63.8%, away 36.2%, confidence Low
-- Golden State Warriors at Memphis Grizzlies: Golden State Warriors, Memphis Grizzlies 102 - 122 Golden State Warriors, home 30.0%, away 70.0%, confidence Medium
-- New York Knicks at Houston Rockets: New York Knicks, Houston Rockets 94 - 123 New York Knicks, home 28.0%, away 72.0%, confidence Medium
-- Atlanta Hawks at Phoenix Suns: Atlanta Hawks, Phoenix Suns 114 - 116 Atlanta Hawks, home 41.9%, away 58.1%, confidence Low
-- Minnesota Timberwolves at Utah Jazz: Minnesota Timberwolves, Utah Jazz 109 - 124 Minnesota Timberwolves, home 30.0%, away 70.0%, confidence Medium
-- New Orleans Pelicans at Los Angeles Lakers: Los Angeles Lakers, Los Angeles Lakers 112 - 107 New Orleans Pelicans, home 64.9%, away 35.1%, confidence Low
+- San Antonio Spurs at Cleveland Cavaliers: San Antonio Spurs, Cleveland Cavaliers 102 - 121 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- Denver Nuggets at Portland Trail Blazers: Denver Nuggets, Portland Trail Blazers 112 - 113 Denver Nuggets, home 46.6%, away 53.4%, confidence Low
 
 Today's Football Predictions
 - No games available.
 
 Highest Confidence Picks
-- Miami Heat at Chicago Bulls: Miami Heat, Chicago Bulls 110 - 132 Miami Heat, home 28.0%, away 72.0%, confidence Medium
-- New York Knicks at Houston Rockets: New York Knicks, Houston Rockets 94 - 123 New York Knicks, home 28.0%, away 72.0%, confidence Medium
-- Toronto Raptors at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 118 - 104 Toronto Raptors, home 70.0%, away 30.0%, confidence Medium
+- San Antonio Spurs at Cleveland Cavaliers: San Antonio Spurs, Cleveland Cavaliers 102 - 121 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- Denver Nuggets at Portland Trail Blazers: Denver Nuggets, Portland Trail Blazers 112 - 113 Denver Nuggets, home 46.6%, away 53.4%, confidence Low
 
 Upset Watch
-- Brooklyn Nets at Detroit Pistons: Detroit Pistons, Detroit Pistons 119 - 91 Brooklyn Nets, home 68.0%, away 32.0%, confidence Medium
-- Washington Wizards at Boston Celtics: Boston Celtics, Boston Celtics 129 - 92 Washington Wizards, home 68.0%, away 32.0%, confidence Medium
-- New Orleans Pelicans at Los Angeles Lakers: Los Angeles Lakers, Los Angeles Lakers 112 - 107 New Orleans Pelicans, home 64.9%, away 35.1%, confidence Low
+- Denver Nuggets at Portland Trail Blazers: Denver Nuggets, Portland Trail Blazers 112 - 113 Denver Nuggets, home 46.6%, away 53.4%, confidence Low
 
 Draw Watch
 - No games available.
 
 Injury Risk Games
-- Toronto Raptors at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 118 - 104 Toronto Raptors, home 70.0%, away 30.0%, confidence Medium
-- Brooklyn Nets at Detroit Pistons: Detroit Pistons, Detroit Pistons 119 - 91 Brooklyn Nets, home 68.0%, away 32.0%, confidence Medium
-- Philadelphia 76ers at Orlando Magic: Orlando Magic, Orlando Magic 113 - 96 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
-- Washington Wizards at Boston Celtics: Boston Celtics, Boston Celtics 129 - 92 Washington Wizards, home 68.0%, away 32.0%, confidence Medium
+- San Antonio Spurs at Cleveland Cavaliers: San Antonio Spurs, Cleveland Cavaliers 102 - 121 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- Denver Nuggets at Portland Trail Blazers: Denver Nuggets, Portland Trail Blazers 112 - 113 Denver Nuggets, home 46.6%, away 53.4%, confidence Low
