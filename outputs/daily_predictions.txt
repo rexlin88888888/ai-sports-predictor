@@ -1,11 +1,11 @@
 AI Sports Predictor Daily Report
-Generated: 2026-12-16T05:44:55
+Generated: 2026-12-16T20:55:26
 Model version: v1.0.0
 
 Today's NBA Predictions
 - Washington Wizards at Boston Celtics: Boston Celtics, Boston Celtics 129 - 92 Washington Wizards, home 68.0%, away 32.0%, confidence Medium
 - LA Clippers at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 115 - 108 LA Clippers, home 67.8%, away 32.2%, confidence Medium
-- Phoenix Suns at Detroit Pistons: Detroit Pistons, Detroit Pistons 115 - 101 Phoenix Suns, home 67.8%, away 32.2%, confidence Medium
+- Phoenix Suns at Detroit Pistons: Detroit Pistons, Detroit Pistons 114 - 101 Phoenix Suns, home 67.4%, away 32.6%, confidence Medium
 - Golden State Warriors at Indiana Pacers: Golden State Warriors, Indiana Pacers 110 - 112 Golden State Warriors, home 36.1%, away 63.9%, confidence Low
 - Cleveland Cavaliers at Orlando Magic: Orlando Magic, Orlando Magic 111 - 103 Cleveland Cavaliers, home 63.9%, away 36.1%, confidence Medium
 - Dallas Mavericks at Brooklyn Nets: Brooklyn Nets, Brooklyn Nets 115 - 113 Dallas Mavericks, home 51.0%, away 49.0%, confidence Low
@@ -36,5 +36,5 @@ Draw Watch
 Injury Risk Games
 - Washington Wizards at Boston Celtics: Boston Celtics, Boston Celtics 129 - 92 Washington Wizards, home 68.0%, away 32.0%, confidence Medium
 - LA Clippers at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 115 - 108 LA Clippers, home 67.8%, away 32.2%, confidence Medium
-- Phoenix Suns at Detroit Pistons: Detroit Pistons, Detroit Pistons 115 - 101 Phoenix Suns, home 67.8%, away 32.2%, confidence Medium
+- Phoenix Suns at Detroit Pistons: Detroit Pistons, Detroit Pistons 114 - 101 Phoenix Suns, home 67.4%, away 32.6%, confidence Medium
 - Golden State Warriors at Indiana Pacers: Golden State Warriors, Indiana Pacers 110 - 112 Golden State Warriors, home 36.1%, away 63.9%, confidence Low
