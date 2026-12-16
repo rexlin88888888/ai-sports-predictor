@@ -1,7 +1,7 @@
 Twitter/X Post
-Today's model pick: San Antonio Spurs in San Antonio Spurs at Cleveland Cavaliers.
-Projected score: Cleveland Cavaliers 102 - 121 San Antonio Spurs.
-Watchlist note: Model favors San Antonio Spurs mainly because of recent form (+12.0 rating edge).
+Today's model pick: San Antonio Spurs in San Antonio Spurs at Toronto Raptors.
+Projected score: Toronto Raptors 107 - 119 San Antonio Spurs.
+Watchlist note: Model favors San Antonio Spurs mainly because of team strength (+10.9 rating edge).
 Confidence: Medium. Model version: v1.0.0.
 Hashtags: #SportsAI #ModelPick #SportsPredictions
 
@@ -12,9 +12,9 @@ Instagram Caption
 Today's AI Sports Predictor board is live.
 
 Top model pick: San Antonio Spurs
-Matchup: San Antonio Spurs at Cleveland Cavaliers
-Projection: Cleveland Cavaliers 102 - 121 San Antonio Spurs
-Signal: Model favors San Antonio Spurs mainly because of recent form (+12.0 rating edge).
+Matchup: San Antonio Spurs at Toronto Raptors
+Projection: Toronto Raptors 107 - 119 San Antonio Spurs
+Signal: Model favors San Antonio Spurs mainly because of team strength (+10.9 rating edge).
 
 No major draw watchlist today.
 
