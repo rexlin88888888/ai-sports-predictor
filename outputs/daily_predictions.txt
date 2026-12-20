@@ -1,30 +1,37 @@
 AI Sports Predictor Daily Report
-Generated: 2026-12-19T16:45:57
+Generated: 2026-12-20T17:02:28
 Model version: v1.0.0
 
 Today's NBA Predictions
-- Portland Trail Blazers at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 122 - 100 Portland Trail Blazers, home 70.0%, away 30.0%, confidence Medium
-- Orlando Magic at Atlanta Hawks: Orlando Magic, Atlanta Hawks 108 - 110 Orlando Magic, home 48.1%, away 51.9%, confidence Low
-- Chicago Bulls at Dallas Mavericks: Dallas Mavericks, Dallas Mavericks 118 - 112 Chicago Bulls, home 57.0%, away 43.0%, confidence Low
-- Los Angeles Lakers at Denver Nuggets: Denver Nuggets, Denver Nuggets 116 - 98 Los Angeles Lakers, home 70.0%, away 30.0%, confidence Medium
+- Washington Wizards at Brooklyn Nets: Brooklyn Nets, Brooklyn Nets 117 - 103 Washington Wizards, home 70.0%, away 30.0%, confidence Medium
+- Houston Rockets at Toronto Raptors: Toronto Raptors, Toronto Raptors 110 - 105 Houston Rockets, home 68.5%, away 31.5%, confidence Medium
+- Phoenix Suns at Memphis Grizzlies: Phoenix Suns, Memphis Grizzlies 102 - 122 Phoenix Suns, home 30.0%, away 70.0%, confidence Medium
+- Utah Jazz at Cleveland Cavaliers: Cleveland Cavaliers, Cleveland Cavaliers 125 - 106 Utah Jazz, home 70.0%, away 30.0%, confidence Medium
+- Sacramento Kings at Miami Heat: Miami Heat, Miami Heat 132 - 102 Sacramento Kings, home 80.0%, away 20.0%, confidence Medium
+- Oklahoma City Thunder at Atlanta Hawks: Oklahoma City Thunder, Atlanta Hawks 107 - 114 Oklahoma City Thunder, home 36.6%, away 63.4%, confidence Medium
+- San Antonio Spurs at New Orleans Pelicans: San Antonio Spurs, New Orleans Pelicans 102 - 131 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- Detroit Pistons at Boston Celtics: Boston Celtics, Boston Celtics 107 - 104 Detroit Pistons, home 54.8%, away 45.2%, confidence Low
+- Golden State Warriors at Milwaukee Bucks: Golden State Warriors, Milwaukee Bucks 108 - 109 Golden State Warriors, home 41.0%, away 59.0%, confidence Low
+- Indiana Pacers at LA Clippers: LA Clippers, LA Clippers 126 - 99 Indiana Pacers, home 70.0%, away 30.0%, confidence Medium
 
 Today's Football Predictions
 - No games available.
 
 Highest Confidence Picks
-- Portland Trail Blazers at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 122 - 100 Portland Trail Blazers, home 70.0%, away 30.0%, confidence Medium
-- Los Angeles Lakers at Denver Nuggets: Denver Nuggets, Denver Nuggets 116 - 98 Los Angeles Lakers, home 70.0%, away 30.0%, confidence Medium
-- Chicago Bulls at Dallas Mavericks: Dallas Mavericks, Dallas Mavericks 118 - 112 Chicago Bulls, home 57.0%, away 43.0%, confidence Low
+- Sacramento Kings at Miami Heat: Miami Heat, Miami Heat 132 - 102 Sacramento Kings, home 80.0%, away 20.0%, confidence Medium
+- San Antonio Spurs at New Orleans Pelicans: San Antonio Spurs, New Orleans Pelicans 102 - 131 San Antonio Spurs, home 28.0%, away 72.0%, confidence Medium
+- Washington Wizards at Brooklyn Nets: Brooklyn Nets, Brooklyn Nets 117 - 103 Washington Wizards, home 70.0%, away 30.0%, confidence Medium
 
 Upset Watch
-- Chicago Bulls at Dallas Mavericks: Dallas Mavericks, Dallas Mavericks 118 - 112 Chicago Bulls, home 57.0%, away 43.0%, confidence Low
-- Orlando Magic at Atlanta Hawks: Orlando Magic, Atlanta Hawks 108 - 110 Orlando Magic, home 48.1%, away 51.9%, confidence Low
+- Oklahoma City Thunder at Atlanta Hawks: Oklahoma City Thunder, Atlanta Hawks 107 - 114 Oklahoma City Thunder, home 36.6%, away 63.4%, confidence Medium
+- Golden State Warriors at Milwaukee Bucks: Golden State Warriors, Milwaukee Bucks 108 - 109 Golden State Warriors, home 41.0%, away 59.0%, confidence Low
+- Detroit Pistons at Boston Celtics: Boston Celtics, Boston Celtics 107 - 104 Detroit Pistons, home 54.8%, away 45.2%, confidence Low
 
 Draw Watch
 - No games available.
 
 Injury Risk Games
-- Portland Trail Blazers at Charlotte Hornets: Charlotte Hornets, Charlotte Hornets 122 - 100 Portland Trail Blazers, home 70.0%, away 30.0%, confidence Medium
-- Orlando Magic at Atlanta Hawks: Orlando Magic, Atlanta Hawks 108 - 110 Orlando Magic, home 48.1%, away 51.9%, confidence Low
-- Chicago Bulls at Dallas Mavericks: Dallas Mavericks, Dallas Mavericks 118 - 112 Chicago Bulls, home 57.0%, away 43.0%, confidence Low
-- Los Angeles Lakers at Denver Nuggets: Denver Nuggets, Denver Nuggets 116 - 98 Los Angeles Lakers, home 70.0%, away 30.0%, confidence Medium
+- Washington Wizards at Brooklyn Nets: Brooklyn Nets, Brooklyn Nets 117 - 103 Washington Wizards, home 70.0%, away 30.0%, confidence Medium
+- Houston Rockets at Toronto Raptors: Toronto Raptors, Toronto Raptors 110 - 105 Houston Rockets, home 68.5%, away 31.5%, confidence Medium
+- Phoenix Suns at Memphis Grizzlies: Phoenix Suns, Memphis Grizzlies 102 - 122 Phoenix Suns, home 30.0%, away 70.0%, confidence Medium
+- Utah Jazz at Cleveland Cavaliers: Cleveland Cavaliers, Cleveland Cavaliers 125 - 106 Utah Jazz, home 70.0%, away 30.0%, confidence Medium
