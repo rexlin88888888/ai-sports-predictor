@@ -1,21 +1,31 @@
 AI Sports Predictor Daily Report
-Generated: 2026-12-24T18:29:09
+Generated: 2026-12-25T18:31:46
 Model version: v1.0.0
 
 Today's NBA Predictions
-- No games available.
+- San Antonio Spurs at New York Knicks: New York Knicks, New York Knicks 124 - 103 San Antonio Spurs, home 69.1%, away 30.9%, confidence Medium
+- Miami Heat at Boston Celtics: Boston Celtics, Boston Celtics 119 - 117 Miami Heat, home 56.6%, away 43.4%, confidence Low
+- Philadelphia 76ers at Los Angeles Lakers: Los Angeles Lakers, Los Angeles Lakers 105 - 97 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
+- Oklahoma City Thunder at Minnesota Timberwolves: Oklahoma City Thunder, Minnesota Timberwolves 110 - 111 Oklahoma City Thunder, home 39.8%, away 60.2%, confidence Medium
+- Denver Nuggets at Golden State Warriors: Denver Nuggets, Golden State Warriors 106 - 118 Denver Nuggets, home 30.0%, away 70.0%, confidence Medium
 
 Today's Football Predictions
 - No games available.
 
 Highest Confidence Picks
-- No games available.
+- Philadelphia 76ers at Los Angeles Lakers: Los Angeles Lakers, Los Angeles Lakers 105 - 97 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
+- Denver Nuggets at Golden State Warriors: Denver Nuggets, Golden State Warriors 106 - 118 Denver Nuggets, home 30.0%, away 70.0%, confidence Medium
+- San Antonio Spurs at New York Knicks: New York Knicks, New York Knicks 124 - 103 San Antonio Spurs, home 69.1%, away 30.9%, confidence Medium
 
 Upset Watch
-- No games available.
+- Oklahoma City Thunder at Minnesota Timberwolves: Oklahoma City Thunder, Minnesota Timberwolves 110 - 111 Oklahoma City Thunder, home 39.8%, away 60.2%, confidence Medium
+- Miami Heat at Boston Celtics: Boston Celtics, Boston Celtics 119 - 117 Miami Heat, home 56.6%, away 43.4%, confidence Low
 
 Draw Watch
 - No games available.
 
 Injury Risk Games
-- No games available.
+- San Antonio Spurs at New York Knicks: New York Knicks, New York Knicks 124 - 103 San Antonio Spurs, home 69.1%, away 30.9%, confidence Medium
+- Miami Heat at Boston Celtics: Boston Celtics, Boston Celtics 119 - 117 Miami Heat, home 56.6%, away 43.4%, confidence Low
+- Philadelphia 76ers at Los Angeles Lakers: Los Angeles Lakers, Los Angeles Lakers 105 - 97 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
+- Oklahoma City Thunder at Minnesota Timberwolves: Oklahoma City Thunder, Minnesota Timberwolves 110 - 111 Oklahoma City Thunder, home 39.8%, away 60.2%, confidence Medium

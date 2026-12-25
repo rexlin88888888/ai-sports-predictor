@@ -1,6 +1,12 @@
-Title: No games on the model board today
+Title: Today's model board has one matchup to watch
 
 Script:
-No games are available today. Check back after the next schedule update.
+Stop scrolling. The model board is live.
+Top watchlist game: Philadelphia 76ers at Los Angeles Lakers.
+Model pick: Los Angeles Lakers.
+Projected score: Los Angeles Lakers 105 - 97 Philadelphia 76ers.
+Why it matters: Model favors Los Angeles Lakers mainly because of team strength (+6.2 rating edge).
+Upset watchlist: Oklahoma City Thunder in Oklahoma City Thunder at Minnesota Timberwolves.
+Follow for the daily prediction card and result recap.
 
-Hashtags: #SportsAI #ModelPick #SportsPredictions
+Hashtags: #SportsAI #ModelPick #SportsPredictions #NBAPicks #FootballPredictions

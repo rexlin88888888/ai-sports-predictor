@@ -1,1 +1,13 @@
-No daily predictions found.
+AI Sports Predictor Performance Report
+Generated: 2026-12-25T18:37:43
+
+total predictions: 5
+settled predictions: 0
+pending predictions: 5
+overall accuracy: N/A
+NBA accuracy: N/A
+Football accuracy: N/A
+draw accuracy: N/A
+high confidence accuracy: N/A
+upset alert accuracy: N/A
+best value accuracy: N/A
