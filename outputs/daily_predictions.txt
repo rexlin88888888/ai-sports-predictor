@@ -1,35 +1,39 @@
 AI Sports Predictor Daily Report
-Generated: 2026-12-26T17:31:28
+Generated: 2026-12-27T17:55:04
 Model version: v1.0.0
 
 Today's NBA Predictions
-- Portland Trail Blazers at Washington Wizards: Portland Trail Blazers, Washington Wizards 99 - 127 Portland Trail Blazers, home 30.0%, away 70.0%, confidence Medium
-- Charlotte Hornets at Atlanta Hawks: Charlotte Hornets, Atlanta Hawks 101 - 121 Charlotte Hornets, home 32.3%, away 67.7%, confidence Medium
-- Indiana Pacers at Utah Jazz: Utah Jazz, Utah Jazz 119 - 117 Indiana Pacers, home 55.5%, away 44.5%, confidence Low
-- New Orleans Pelicans at Brooklyn Nets: New Orleans Pelicans, Brooklyn Nets 108 - 116 New Orleans Pelicans, home 39.9%, away 60.1%, confidence Low
-- Toronto Raptors at Orlando Magic: Orlando Magic, Orlando Magic 111 - 109 Toronto Raptors, home 58.0%, away 42.0%, confidence Low
-- Detroit Pistons at Chicago Bulls: Detroit Pistons, Chicago Bulls 102 - 121 Detroit Pistons, home 30.0%, away 70.0%, confidence Medium
-- Phoenix Suns at Dallas Mavericks: Phoenix Suns, Dallas Mavericks 113 - 115 Phoenix Suns, home 30.0%, away 70.0%, confidence Medium
-- Memphis Grizzlies at LA Clippers: LA Clippers, LA Clippers 136 - 90 Memphis Grizzlies, home 70.0%, away 30.0%, confidence Medium
+- Oklahoma City Thunder at Houston Rockets: Oklahoma City Thunder, Houston Rockets 106 - 107 Oklahoma City Thunder, home 34.0%, away 66.0%, confidence Medium
+- Washington Wizards at Cleveland Cavaliers: Cleveland Cavaliers, Cleveland Cavaliers 129 - 95 Washington Wizards, home 70.0%, away 30.0%, confidence Medium
+- Charlotte Hornets at Miami Heat: Charlotte Hornets, Miami Heat 115 - 120 Charlotte Hornets, home 34.1%, away 65.9%, confidence Medium
+- Brooklyn Nets at New York Knicks: New York Knicks, New York Knicks 140 - 82 Brooklyn Nets, home 80.0%, away 20.0%, confidence Medium
+- Milwaukee Bucks at Orlando Magic: Orlando Magic, Orlando Magic 115 - 97 Milwaukee Bucks, home 70.0%, away 30.0%, confidence Medium
+- Utah Jazz at Sacramento Kings: Sacramento Kings, Sacramento Kings 118 - 113 Utah Jazz, home 63.1%, away 36.9%, confidence Low
+- Portland Trail Blazers at Detroit Pistons: Detroit Pistons, Detroit Pistons 112 - 104 Portland Trail Blazers, home 68.0%, away 32.0%, confidence Medium
+- Atlanta Hawks at San Antonio Spurs: San Antonio Spurs, San Antonio Spurs 127 - 98 Atlanta Hawks, home 76.2%, away 23.8%, confidence Medium
+- Indiana Pacers at Denver Nuggets: Denver Nuggets, Denver Nuggets 124 - 102 Indiana Pacers, home 68.0%, away 32.0%, confidence Medium
+- Minnesota Timberwolves at Golden State Warriors: Minnesota Timberwolves, Golden State Warriors 106 - 115 Minnesota Timberwolves, home 30.0%, away 70.0%, confidence Medium
+- Philadelphia 76ers at LA Clippers: LA Clippers, LA Clippers 120 - 97 Philadelphia 76ers, home 70.0%, away 30.0%, confidence Medium
+- Memphis Grizzlies at Los Angeles Lakers: Los Angeles Lakers, Los Angeles Lakers 121 - 92 Memphis Grizzlies, home 68.0%, away 32.0%, confidence Medium
 
 Today's Football Predictions
-- No games available.
+- Saudi Arabia vs Qatar: Draw, Saudi Arabia 1 - 1 Qatar, home 32.9%, away 29.8%, draw 37.2%, confidence Low
 
 Highest Confidence Picks
-- Portland Trail Blazers at Washington Wizards: Portland Trail Blazers, Washington Wizards 99 - 127 Portland Trail Blazers, home 30.0%, away 70.0%, confidence Medium
-- Detroit Pistons at Chicago Bulls: Detroit Pistons, Chicago Bulls 102 - 121 Detroit Pistons, home 30.0%, away 70.0%, confidence Medium
-- Phoenix Suns at Dallas Mavericks: Phoenix Suns, Dallas Mavericks 113 - 115 Phoenix Suns, home 30.0%, away 70.0%, confidence Medium
+- Brooklyn Nets at New York Knicks: New York Knicks, New York Knicks 140 - 82 Brooklyn Nets, home 80.0%, away 20.0%, confidence Medium
+- Atlanta Hawks at San Antonio Spurs: San Antonio Spurs, San Antonio Spurs 127 - 98 Atlanta Hawks, home 76.2%, away 23.8%, confidence Medium
+- Washington Wizards at Cleveland Cavaliers: Cleveland Cavaliers, Cleveland Cavaliers 129 - 95 Washington Wizards, home 70.0%, away 30.0%, confidence Medium
 
 Upset Watch
-- Charlotte Hornets at Atlanta Hawks: Charlotte Hornets, Atlanta Hawks 101 - 121 Charlotte Hornets, home 32.3%, away 67.7%, confidence Medium
-- New Orleans Pelicans at Brooklyn Nets: New Orleans Pelicans, Brooklyn Nets 108 - 116 New Orleans Pelicans, home 39.9%, away 60.1%, confidence Low
-- Toronto Raptors at Orlando Magic: Orlando Magic, Orlando Magic 111 - 109 Toronto Raptors, home 58.0%, away 42.0%, confidence Low
+- Indiana Pacers at Denver Nuggets: Denver Nuggets, Denver Nuggets 124 - 102 Indiana Pacers, home 68.0%, away 32.0%, confidence Medium
+- Memphis Grizzlies at Los Angeles Lakers: Los Angeles Lakers, Los Angeles Lakers 121 - 92 Memphis Grizzlies, home 68.0%, away 32.0%, confidence Medium
+- Oklahoma City Thunder at Houston Rockets: Oklahoma City Thunder, Houston Rockets 106 - 107 Oklahoma City Thunder, home 34.0%, away 66.0%, confidence Medium
 
 Draw Watch
-- No games available.
+- Saudi Arabia vs Qatar: Draw, Saudi Arabia 1 - 1 Qatar, home 32.9%, away 29.8%, draw 37.2%, confidence Low
 
 Injury Risk Games
-- Portland Trail Blazers at Washington Wizards: Portland Trail Blazers, Washington Wizards 99 - 127 Portland Trail Blazers, home 30.0%, away 70.0%, confidence Medium
-- Charlotte Hornets at Atlanta Hawks: Charlotte Hornets, Atlanta Hawks 101 - 121 Charlotte Hornets, home 32.3%, away 67.7%, confidence Medium
-- Indiana Pacers at Utah Jazz: Utah Jazz, Utah Jazz 119 - 117 Indiana Pacers, home 55.5%, away 44.5%, confidence Low
-- New Orleans Pelicans at Brooklyn Nets: New Orleans Pelicans, Brooklyn Nets 108 - 116 New Orleans Pelicans, home 39.9%, away 60.1%, confidence Low
+- Oklahoma City Thunder at Houston Rockets: Oklahoma City Thunder, Houston Rockets 106 - 107 Oklahoma City Thunder, home 34.0%, away 66.0%, confidence Medium
+- Washington Wizards at Cleveland Cavaliers: Cleveland Cavaliers, Cleveland Cavaliers 129 - 95 Washington Wizards, home 70.0%, away 30.0%, confidence Medium
+- Charlotte Hornets at Miami Heat: Charlotte Hornets, Miami Heat 115 - 120 Charlotte Hornets, home 34.1%, away 65.9%, confidence Medium
+- Brooklyn Nets at New York Knicks: New York Knicks, New York Knicks 140 - 82 Brooklyn Nets, home 80.0%, away 20.0%, confidence Medium
